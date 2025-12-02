@@ -18,6 +18,9 @@
         -webkit-tap-highlight-color: transparent;
         overscroll-behavior-y: none;
         font-family: var(--font-outfit), sans-serif;
+        /* Fix for mobile browser address bars */
+        height: 100vh;
+        height: 100dvh; 
       }
       /* Hide scrollbar for clean chat UI */
       .no-scrollbar::-webkit-scrollbar {
@@ -54,7 +57,6 @@
       }
     </style>
 
-<link rel="stylesheet" href="/index.css">
   <script type="importmap">
 {
   "imports": {
@@ -69,9 +71,10 @@
   }
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-DTsT2Fd9.js"></script>
+  <script type="module" crossorigin src="./assets/index-CAlZRt_T.js"></script>
 </head>
-  <body class="bg-slate-50 text-slate-800 antialiased h-screen overflow-hidden">
-    <div id="root" class="h-full w-full max-w-md mx-auto bg-white shadow-xl relative overflow-hidden flex flex-col"></div>
+  <body class="bg-slate-200 text-slate-800 antialiased overflow-hidden w-full md:flex md:items-center md:justify-center">
+    <!-- Container Principal: Fullscreen no mobile, Card Flutuante no Desktop -->
+    <div id="root" class="h-full w-full md:h-[92dvh] md:max-w-lg md:rounded-2xl md:shadow-2xl bg-white relative overflow-hidden flex flex-col mx-auto transition-all duration-300"></div>
   </body>
 </html>
